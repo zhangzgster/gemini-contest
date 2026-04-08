@@ -1,0 +1,5 @@
+# Dependencies for this app only (no tiktoken).
+# Broken/incomplete .venv (e.g. "No module named google" under .venv/bin/python):  rm -rf .venv && ./install.sh
+# If something else pulls tiktoken on Python 3.14, use Python 3.13 for the venv or install Rust.
+google-genai>=1.0.0
+python-dotenv>=1.0.0
